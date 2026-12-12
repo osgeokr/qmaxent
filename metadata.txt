@@ -64,7 +64,7 @@ about=QMaxent runs the full Maxent SDM workflow inside QGIS, integrating
     - OpenStreetMap Nominatim reverse geocoding (no API key)
 
     Auxiliary dialogs (outside the main flow):
-    - Dependency Installer — first-run isolated-venv setup
+    - Dependency Installer — installs the packages QGIS does not provide
     - Example Dataset Downloader — one-click example datasets
 
     Results export: multi-sheet styled XLSX (Times New Roman,
