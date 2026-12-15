@@ -17,18 +17,17 @@ QMaxent는 QGIS에 이미 들어 있는 Python 패키지(NumPy, SciPy, pandas �
 버전으로 QMaxent 전용 폴더에 설치합니다. 플러그인을 처음 실행할 때 일회성
 설치 패널이 열립니다.
 
-![QMaxent — Dependencies 다이얼로그, 의존성 미설치 상태](../images/ui/dialog-dependencies.png)
+![설치 전 QMaxent 의존성 패널](../images/steps/ko/d01_deps_not_installed.png){ .qm-shot width="380" }
 
-**Install / Update Dependencies** 버튼을 누르면 pip 4단계(collecting,
-downloading, building, installing) 진행률이 표시되고, 완료되면 아래와
-같이 녹색 배지로 바뀝니다 — 이 시점에서 QMaxent의 모든 기능이 사용
-가능합니다.
+**의존성 설치 / 업데이트** 버튼을 누르면 진행률 막대가 표시되며, 설치에는
+1~3분 정도 걸립니다. 설치가 끝나면 아래와 같이 상태 표시가 녹색으로 바뀌고,
+이때부터 QMaxent의 모든 기능을 사용할 수 있습니다.
 
-![QMaxent — Dependencies 다이얼로그, 환경 준비 완료](../images/ui/dialog-dependencies-installed.png)
+![설치가 끝나 초록색 준비 완료 상태가 표시된 QMaxent 의존성 패널](../images/steps/ko/d03_deps_ready.png){ .qm-shot width="380" }
 
-QGIS 메이저 버전 업그레이드 등으로 패키지 폴더를 다시 만들고 싶다면 같은
-다이얼로그의 **Remove Environment** 버튼을 누르면 깨끗하게 초기화할 수
-있습니다.
+QGIS를 업데이트한 뒤 다시 설치해야 하는 경우는 새 QGIS의 Python이나
+NumPy 버전이 달라졌을 때뿐입니다. 이때 패널이 새 QGIS에 맞는 폴더로 한 번
+더 설치하도록 안내합니다.
 
 ## 1. 자료
 

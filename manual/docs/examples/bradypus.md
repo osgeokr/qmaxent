@@ -20,18 +20,17 @@ its own package folder, in versions that match the QGIS packages (see
 The first time you open the plugin, you are invited to perform a
 one-time install:
 
-![QMaxent — Dependencies dialog, environment not installed](../images/ui/dialog-dependencies.png)
+![QMaxent Dependencies panel before the installation](../images/steps/en/d01_deps_not_installed.png){ .qm-shot width="380" }
 
-Click **Install / Update Dependencies**. The progress bar walks
-through the four pip phases (collecting, downloading, building,
-installing) and finishes with the green badge below — at that point
-every QMaxent feature is ready to run.
+Click **Install / Update Dependencies**. A progress bar shows the
+installation, which takes one to three minutes. When it finishes, the
+status turns green, as below, and every QMaxent feature is ready to run.
 
-![QMaxent — Dependencies dialog, environment ready](../images/ui/dialog-dependencies-installed.png)
+![QMaxent Dependencies panel after the installation, with the green ready status](../images/steps/en/d03_deps_ready.png){ .qm-shot width="380" }
 
-If you ever need to recreate the package folder (e.g. after a major
-QGIS upgrade), the **Remove Environment** button on the same dialog is
-the clean way to start over.
+A QGIS update needs a new installation only when it brings another
+Python or NumPy version. The panel then asks you to install once more,
+into a folder that matches the new QGIS.
 
 ## 1. Dataset
 
