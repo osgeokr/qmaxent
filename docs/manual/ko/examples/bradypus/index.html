@@ -1414,15 +1414,14 @@
 그대로 쓰고, 없는 패키지(elapid, scikit-learn 등)만 QGIS의 패키지와 맞는
 버전으로 QMaxent 전용 폴더에 설치합니다. 플러그인을 처음 실행할 때 일회성
 설치 패널이 열립니다.</p>
-<p><img alt="QMaxent — Dependencies 다이얼로그, 의존성 미설치 상태" src="../../../images/ui/dialog-dependencies.png" /></p>
-<p><strong>Install / Update Dependencies</strong> 버튼을 누르면 pip 4단계(collecting,
-downloading, building, installing) 진행률이 표시되고, 완료되면 아래와
-같이 녹색 배지로 바뀝니다 — 이 시점에서 QMaxent의 모든 기능이 사용
-가능합니다.</p>
-<p><img alt="QMaxent — Dependencies 다이얼로그, 환경 준비 완료" src="../../../images/ui/dialog-dependencies-installed.png" /></p>
-<p>QGIS 메이저 버전 업그레이드 등으로 패키지 폴더를 다시 만들고 싶다면 같은
-다이얼로그의 <strong>Remove Environment</strong> 버튼을 누르면 깨끗하게 초기화할 수
-있습니다.</p>
+<p><img alt="설치 전 QMaxent 의존성 패널" class="qm-shot" src="../../../images/steps/ko/d01_deps_not_installed.png" width="380" /></p>
+<p><strong>의존성 설치 / 업데이트</strong> 버튼을 누르면 진행률 막대가 표시되며, 설치에는
+1~3분 정도 걸립니다. 설치가 끝나면 아래와 같이 상태 표시가 녹색으로 바뀌고,
+이때부터 QMaxent의 모든 기능을 사용할 수 있습니다.</p>
+<p><img alt="설치가 끝나 초록색 준비 완료 상태가 표시된 QMaxent 의존성 패널" class="qm-shot" src="../../../images/steps/ko/d03_deps_ready.png" width="380" /></p>
+<p>QGIS를 업데이트한 뒤 다시 설치해야 하는 경우는 새 QGIS의 Python이나
+NumPy 버전이 달라졌을 때뿐입니다. 이때 패널이 새 QGIS에 맞는 폴더로 한 번
+더 설치하도록 안내합니다.</p>
 <h2 id="1">1. 자료<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
 <p>Phillips et al. (2006) 자료는 다음을 포함합니다.</p>
 <table>

@@ -1417,15 +1417,14 @@ its own package folder, in versions that match the QGIS packages (see
 <a href="../../dependencies/">Dependencies</a>).
 The first time you open the plugin, you are invited to perform a
 one-time install:</p>
-<p><img alt="QMaxent — Dependencies dialog, environment not installed" src="../../images/ui/dialog-dependencies.png" /></p>
-<p>Click <strong>Install / Update Dependencies</strong>. The progress bar walks
-through the four pip phases (collecting, downloading, building,
-installing) and finishes with the green badge below — at that point
-every QMaxent feature is ready to run.</p>
-<p><img alt="QMaxent — Dependencies dialog, environment ready" src="../../images/ui/dialog-dependencies-installed.png" /></p>
-<p>If you ever need to recreate the package folder (e.g. after a major
-QGIS upgrade), the <strong>Remove Environment</strong> button on the same dialog is
-the clean way to start over.</p>
+<p><img alt="QMaxent Dependencies panel before the installation" class="qm-shot" src="../../images/steps/en/d01_deps_not_installed.png" width="380" /></p>
+<p>Click <strong>Install / Update Dependencies</strong>. A progress bar shows the
+installation, which takes one to three minutes. When it finishes, the
+status turns green, as below, and every QMaxent feature is ready to run.</p>
+<p><img alt="QMaxent Dependencies panel after the installation, with the green ready status" class="qm-shot" src="../../images/steps/en/d03_deps_ready.png" width="380" /></p>
+<p>A QGIS update needs a new installation only when it brings another
+Python or NumPy version. The panel then asks you to install once more,
+into a folder that matches the new QGIS.</p>
 <h2 id="1-dataset">1. Dataset<a class="headerlink" href="#1-dataset" title="Permanent link">&para;</a></h2>
 <p>The Phillips et al. (2006) dataset, as distributed with the R package
 dismo, contains 116 presences, 8 bioclimatic variables and one
